@@ -77,26 +77,6 @@ const ghostwriter = require("./ghostwriter");
 
 ghostwriter("BBB##O~"); // "BOO"
 ```
-
-**ES Modules:**
-
-If your project uses `import`/`export` (`"type": "module"` in `package.json`, or a bundler like Vite, Webpack, Rollup), replace the last line of `ghostwriter.js`:
-
-```diff
-- module.exports = ghostwriter;
-+ export default ghostwriter;
-```
-
-Then import it as:
-
-```javascript
-import ghostwriter from "./ghostwriter.js";
-
-ghostwriter("ab~c#"); // "abb"
-```
-
-> **Note:** A file can only use one module system at a time. `module.exports` (CommonJS) and `export default` (ES Modules) are not interchangeable in the same file. Pick the one that matches your project setup.
-
 ## TypeScript
 
 **File:** `ghostwriter.ts`
