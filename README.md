@@ -7,7 +7,7 @@
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Cassidoo.co](https://img.shields.io/badge/Cassidoo.co-Newsletter-yellow)
 
-##Cassidoo Newsletter Mon, 19 Oct 2026
+## Cassidoo Newsletter Mon, 19 Oct 2026
 
 There's a ghost in your keyboard! It keeps typing weird symbols in your words. `ghostwriter(s)` takes the string you typed (with the ghost's interference) and returns the final text.
 
